@@ -130,7 +130,7 @@ export default function AuthPage() {
   const location = useLocation();
   const [mode, setMode] = useState('login');
 
-  if (user) return <Navigate to={location.state?.from?.pathname ?? '/'} replace />;
+  if (user) return <Navigate to={location.state?.from?.pathname ?? '/board'} replace />;
 
   return (
     <div className="min-h-dvh">

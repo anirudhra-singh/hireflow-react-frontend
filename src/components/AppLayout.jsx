@@ -9,7 +9,7 @@ import { SidebarBody, SidebarBrand, SidebarLabel, SidebarLink } from './Sidebar.
 
 // SIDEBAR: the menu items. To add a page, add a line here AND a <Route> in App.jsx.
 const NAV_ITEMS = [
-  { to: '/', label: 'Board', icon: 'board', end: true },
+  { to: '/board', label: 'Board', icon: 'board', end: false },
   { to: '/timeline', label: 'Timeline', icon: 'timeline', end: false },
   { to: '/analytics', label: 'Analytics', icon: 'analytics', end: false },
 ];
